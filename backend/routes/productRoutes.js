@@ -222,7 +222,7 @@ router.get("/", async (req, res) => {
     res.json(products);
   } catch (error) {
     console.error(error);
-    res.status(500).send("Server error");
+    res.status(500).json({ message: "Server error", error: error.message });
   }
 });
 
@@ -239,7 +239,7 @@ router.get("/best-seller", async (req, res) => {
     }
   } catch (error) {
     console.error(error);
-    res.status(500).send("Server error");
+    res.status(500).json({ message: "Server error", error: error.message });
   }
 });
 
@@ -252,7 +252,7 @@ router.get("/new-arrivals", async (req, res) => {
     res.json(newArrivals)
   } catch (error) {
     console.error(error)
-    res.status(500).send("Server error")
+    res.status(500).json({ message: "Server error", error: error.message })
   }
 });
 

@@ -31,6 +31,9 @@ app.use(cors({
 const PORT = process.env.PORT || 3000;
 
 // Connect to Database
+if (!process.env.MONGO_URI) {
+  console.error("CRITICAL: MONGO_URI is not defined in environment variables!");
+}
 connectDB();
 
 app.get("/", (req, res) => {
