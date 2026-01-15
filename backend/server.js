@@ -21,7 +21,8 @@ app.use(express.json());
 
 // Enable CORS for all origins (you might want to restrict this in production)
 app.use(cors({
-  origin: true,
+  origin: ["https://velora-client-alpha.vercel.app", "http://localhost:5173"],
+  methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
   credentials: true
 }));
 
@@ -34,13 +35,13 @@ app.get("/", (req, res) => {
 });
 
 // API Routes
-app.use("/api/users/", userRoutes);
-app.use("/api/products/", productRoutes);
-app.use("/api/cart/", cartRoutes);
-app.use("/api/checkout/", checkoutRoutes);
-app.use("/api/orders/", orderRoutes);
-app.use("/api/upload/", uploadRoutes);
-app.use("/api/subscribe/", subscriberRoutes);
+app.use("/api/users", userRoutes);
+app.use("/api/products", productRoutes);
+app.use("/api/cart", cartRoutes);
+app.use("/api/checkout", checkoutRoutes);
+app.use("/api/orders", orderRoutes);
+app.use("/api/upload", uploadRoutes);
+app.use("/api/subscribe", subscriberRoutes);
 
 // Admin Routes
 app.use("/api/admin/users", adminRoutes);
