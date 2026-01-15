@@ -2,6 +2,9 @@ const express = require("express");
 const cors = require("cors");
 const dotenv = require("dotenv");
 
+// Load environment variables immediately
+dotenv.config();
+
 const connectDB = require("./config/db");
 const userRoutes = require("./routes/userRoutes");
 const productRoutes = require("./routes/productRoutes");
@@ -15,19 +18,19 @@ const productAdminRoutes = require("./routes/productAdminRoutes");
 const adminOrderRoutes = require("./routes/adminOrderRoutes");
 
 const app = express();
-dotenv.config();
 
 app.use(express.json());
 
-// Enable CORS for all origins (you might want to restrict this in production)
+// Enable CORS
 app.use(cors({
-  origin: ["https://velora-client-alpha.vercel.app", "http://localhost:5173"],
+  origin: ["https://velora-client-alpha.vercel.app", "http://localhost:5173", "https://velora-bice.vercel.app"],
   methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
   credentials: true
 }));
 
 const PORT = process.env.PORT || 3000;
 
+// Connect to Database
 connectDB();
 
 app.get("/", (req, res) => {
@@ -48,7 +51,10 @@ app.use("/api/admin/users", adminRoutes);
 app.use("/api/admin/products", productAdminRoutes);
 app.use("/api/admin/orders", adminOrderRoutes);
 
+if (process.env.NODE_ENV !== "production") {
+  app.listen(PORT, () => {
+    console.log(`Server is running on http://localhost:${PORT}`);
+  });
+}
 
-app.listen(PORT, () => {
-  console.log(`Server is running on http://localhost:${PORT}`);
-});
+module.exports = app;
