@@ -17,11 +17,11 @@ const products = [
     gender: "Men",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=39",
+        url: "https://picsum.dev/500/500?random=39",
         altText: "Classic Oxford Button-Down Shirt Front View",
       },
       {
-        url: "https://picsum.photos/500/500?random=40",
+        url: "https://picsum.dev/500/500?random=40",
         altText: "Classic Oxford Button-Down Shirt Back View",
       },
     ],
@@ -45,11 +45,11 @@ const products = [
     gender: "Men",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=41",
+        url: "https://picsum.dev/500/500?random=41",
         altText: "Slim-Fit Stretch Shirt Front View",
       },
       {
-        url: "https://picsum.photos/500/500?random=42",
+        url: "https://picsum.dev/500/500?random=42",
         altText: "Slim-Fit Stretch Shirt Back View",
       },
     ],
@@ -73,11 +73,11 @@ const products = [
     gender: "Men",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=43",
+        url: "https://picsum.dev/500/500?random=43",
         altText: "Casual Denim Shirt Front View",
       },
       {
-        url: "https://picsum.photos/500/500?random=44",
+        url: "https://picsum.dev/500/500?random=44",
         altText: "Casual Denim Shirt Back View",
       },
     ],
@@ -101,11 +101,11 @@ const products = [
     gender: "Men",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=45",
+        url: "https://picsum.dev/500/500?random=45",
         altText: "Printed Resort Shirt Front View",
       },
       {
-        url: "https://picsum.photos/500/500?random=1",
+        url: "https://picsum.dev/500/500?random=1",
         altText: "Printed Resort Shirt Back View",
       },
     ],
@@ -129,11 +129,11 @@ const products = [
     gender: "Men",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=47",
+        url: "https://picsum.dev/500/500?random=47",
         altText: "Slim-Fit Easy-Iron Shirt Front View",
       },
       {
-        url: "https://picsum.photos/500/500?random=2",
+        url: "https://picsum.dev/500/500?random=2",
         altText: "Slim-Fit Easy-Iron Shirt Front View",
       },
     ],
@@ -157,11 +157,11 @@ const products = [
     gender: "Men",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=3",
+        url: "https://picsum.dev/500/500?random=3",
         altText: "Polo T-Shirt Front View",
       },
       {
-        url: "https://picsum.photos/500/500?random=4",
+        url: "https://picsum.dev/500/500?random=4",
         altText: "Polo T-Shirt Back View",
       },
     ],
@@ -185,7 +185,7 @@ const products = [
     gender: "Men",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=5",
+        url: "https://picsum.dev/500/500?random=5",
         altText: "Oversized Graphic T-Shirt Front View",
       },
     ],
@@ -209,7 +209,7 @@ const products = [
     gender: "Men",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=6",
+        url: "https://picsum.dev/500/500?random=6",
         altText: "Regular-Fit Henley Shirt Front View",
       },
     ],
@@ -233,7 +233,7 @@ const products = [
     gender: "Men",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=7",
+        url: "https://picsum.dev/500/500?random=7",
         altText: "Long-Sleeve Thermal Tee Front View",
       },
     ],
@@ -257,7 +257,7 @@ const products = [
     gender: "Men",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=8",
+        url: "https://picsum.dev/500/500?random=8",
         altText: "V-Neck Classic T-Shirt Front View",
       },
     ],
@@ -281,7 +281,7 @@ const products = [
     gender: "Men",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=9",
+        url: "https://picsum.dev/500/500?random=9",
         altText: "Slim Fit Joggers Front View",
       },
     ],
@@ -305,7 +305,7 @@ const products = [
     gender: "Men",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=10",
+        url: "https://picsum.dev/500/500?random=10",
         altText: "Cargo Joggers Front View",
       },
     ],
@@ -329,7 +329,7 @@ const products = [
     gender: "Men",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=11",
+        url: "https://picsum.dev/500/500?random=11",
         altText: "Tapered Sweatpants Front View",
       },
     ],
@@ -353,7 +353,7 @@ const products = [
     gender: "Men",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=12",
+        url: "https://picsum.dev/500/500?random=12",
         altText: "Denim Jeans Front View",
       },
     ],
@@ -377,7 +377,7 @@ const products = [
     gender: "Men",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=13",
+        url: "https://picsum.dev/500/500?random=13",
         altText: "Chino Pants Front View",
       },
     ],
@@ -401,7 +401,7 @@ const products = [
     gender: "Men",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=14",
+        url: "https://picsum.dev/500/500?random=14",
         altText: "Track Pants Front View",
       },
     ],
@@ -425,7 +425,7 @@ const products = [
     gender: "Men",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=15",
+        url: "https://picsum.dev/500/500?random=15",
         altText: "Slim Fit Trousers Front View",
       },
     ],
@@ -449,7 +449,7 @@ const products = [
     gender: "Men",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=16",
+        url: "https://picsum.dev/500/500?random=16",
         altText: "Cargo Pants Front View",
       },
     ],
@@ -473,7 +473,7 @@ const products = [
     gender: "Men",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=17",
+        url: "https://picsum.dev/500/500?random=17",
         altText: "Relaxed Fit Sweatpants Front View",
       },
     ],
@@ -497,7 +497,7 @@ const products = [
     gender: "Men",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=18",
+        url: "https://picsum.dev/500/500?random=18",
         altText: "Formal Dress Pants Front View",
       },
     ],
@@ -521,7 +521,7 @@ const products = [
     gender: "Women",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=19",
+        url: "https://picsum.dev/500/500?random=19",
         altText: "High-Waist Skinny Jeans",
       },
     ],
@@ -545,7 +545,7 @@ const products = [
     gender: "Women",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=20",
+        url: "https://picsum.dev/500/500?random=20",
         altText: "Wide-Leg Trousers Front View",
       },
     ],
@@ -569,7 +569,7 @@ const products = [
     gender: "Women",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=21",
+        url: "https://picsum.dev/500/500?random=21",
         altText: "Stretch Leggings Front View",
       },
     ],
@@ -593,7 +593,7 @@ const products = [
     gender: "Women",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=22",
+        url: "https://picsum.dev/500/500?random=22",
         altText: "Pleated Midi Skirt Front View",
       },
     ],
@@ -617,7 +617,7 @@ const products = [
     gender: "Women",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=23",
+        url: "https://picsum.dev/500/500?random=23",
         altText: "Flared Palazzo Pants Front View",
       },
     ],
@@ -641,7 +641,7 @@ const products = [
     gender: "Women",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=24",
+        url: "https://picsum.dev/500/500?random=24",
         altText: "High-Rise Joggers Front View",
       },
     ],
@@ -665,7 +665,7 @@ const products = [
     gender: "Women",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=25",
+        url: "https://picsum.dev/500/500?random=25",
         altText: "Paperbag Waist Shorts Front View",
       },
     ],
@@ -689,7 +689,7 @@ const products = [
     gender: "Women",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=26",
+        url: "https://picsum.dev/500/500?random=26",
         altText: "Stretch Denim Shorts Front View",
       },
     ],
@@ -713,7 +713,7 @@ const products = [
     gender: "Women",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=27",
+        url: "https://picsum.dev/500/500?random=27",
         altText: "Culottes Front View",
       },
     ],
@@ -737,7 +737,7 @@ const products = [
     gender: "Women",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=28",
+        url: "https://picsum.dev/500/500?random=28",
         altText: "Classic Pleated Trousers Front View",
       },
     ],
@@ -761,7 +761,7 @@ const products = [
     gender: "Women",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=29",
+        url: "https://picsum.dev/500/500?random=29",
         altText: "Knitted Cropped Top",
       },
     ],
@@ -785,7 +785,7 @@ const products = [
     gender: "Women",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=30",
+        url: "https://picsum.dev/500/500?random=30",
         altText: "Boho Floral Blouse",
       },
     ],
@@ -809,7 +809,7 @@ const products = [
     gender: "Women",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=31",
+        url: "https://picsum.dev/500/500?random=31",
         altText: "Casual T-Shirt",
       },
     ],
@@ -833,7 +833,7 @@ const products = [
     gender: "Women",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=32",
+        url: "https://picsum.dev/500/500?random=32",
         altText: "Off-Shoulder Top",
       },
     ],
@@ -857,7 +857,7 @@ const products = [
     gender: "Women",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=33",
+        url: "https://picsum.dev/500/500?random=33",
         altText: "Lace-Trimmed Cami Top",
       },
     ],
@@ -881,7 +881,7 @@ const products = [
     gender: "Women",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=34",
+        url: "https://picsum.dev/500/500?random=34",
         altText: "Graphic Print Tee",
       },
     ],
@@ -905,7 +905,7 @@ const products = [
     gender: "Women",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=35",
+        url: "https://picsum.dev/500/500?random=35",
         altText: "Ribbed Long-Sleeve Top",
       },
     ],
@@ -929,7 +929,7 @@ const products = [
     gender: "Women",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=36",
+        url: "https://picsum.dev/500/500?random=36",
         altText: "Ruffle-Sleeve Blouse",
       },
     ],
@@ -953,7 +953,7 @@ const products = [
     gender: "Women",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=37",
+        url: "https://picsum.dev/500/500?random=37",
         altText: "Classic Button-Up Shirt",
       },
     ],
@@ -977,7 +977,7 @@ const products = [
     gender: "Women",
     images: [
       {
-        url: "https://picsum.photos/500/500?random=38",
+        url: "https://picsum.dev/500/500?random=38",
         altText: "V-Neck Wrap Top",
       },
     ],
